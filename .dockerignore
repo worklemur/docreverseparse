@@ -1,0 +1,10 @@
+target/
+frontend/node/
+frontend/node_modules/
+frontend/dist/
+.git/
+.idea/
+.vscode/
+*.iml
+*.log
+.mvn/wrapper/apache-maven-*.zip

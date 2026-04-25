@@ -1,0 +1,11 @@
+services:
+  docflow:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: docflow:local
+    container_name: docflow
+    ports:
+      - "8080:8080"
+    environment:
+      TESSDATA_PREFIX: /usr/share/tesseract-ocr/5/tessdata

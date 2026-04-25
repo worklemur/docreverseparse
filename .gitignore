@@ -1,0 +1,30 @@
+# Сборка Java/Maven
+target/
+*.class
+*.jar
+*.war
+
+# Frontend зависимости и артефакты
+frontend/node/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE и локальные настройки
+.idea/
+.vscode/
+*.iml
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Docker / локальные runtime-артефакты
+docker-compose.override.yml
+
+tz.txt
